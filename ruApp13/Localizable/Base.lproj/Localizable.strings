@@ -1,0 +1,27 @@
+/* Onboarding */
+"onboarding.page1.title" = "Grant access to all applications and services";
+"onboarding.page1.description" = "VPN allows access to all internet services, regardless of your location.";
+
+"onboarding.page2.title" = "Thousands of stable and high-speed servers";
+"onboarding.page2.description" = "Connect to reliable servers around the world and enjoy high speeds without limits.";
+
+"onboarding.page3.title" = "Complete anonymity and data protection";
+"onboarding.page3.description" = "Your online actions remain confidential. We do not keep logs and protect traffic through encryption.";
+
+"onboarding.page4.title" = "Pick your favorite apps to configure protocol";
+"onboarding.page4.description" = "If you pick your most used apps, we can pick the best VPN config for optimal speed";
+
+"onboarding.button.next" = "Next";
+"onboarding.button.getStarted" = "Get Started";
+
+/* Paywall */
+"paywall.title" = "VPN Premium";
+"paywall.description" = "Get access to all content!  Get rid of ads and tracking scripts. Select the applications you use to configure the optimal connection. Also, enable the built-in power-saving mode so your phone battery lasts longer.";
+"paywall.feature.security" = "Internet security";
+"paywall.feature.access" = "Access to content from around the world";
+"paywall.feature.privacy" = "Absolute privacy";
+"paywall.button.tryNow" = "Try Now";
+"paywall.button.restore" = "Restore";
+"paywall.terms" = "Terms of Use • Privacy";
+"paywall.secured" = "Secured with Apple";
+

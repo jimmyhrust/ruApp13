@@ -15,11 +15,36 @@
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <color key="backgroundColor" xcode11CocoaTouchSystemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="LouncheScreen" translatesAutoresizingMaskIntoConstraints="NO" id="launch-image-view">
+                            <rect key="frame" x="75" y="302" width="240" height="240"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="240" id="launch-image-width"/>
+                                <constraint firstAttribute="height" constant="240" id="launch-image-height"/>
+                            </constraints>
+                        </imageView>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="tapLogo" translatesAutoresizingMaskIntoConstraints="NO" id="tap-logo-view">
+                            <rect key="frame" x="75" y="302" width="240" height="240"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="240" id="tap-logo-width"/>
+                                <constraint firstAttribute="height" constant="240" id="tap-logo-height"/>
+                            </constraints>
+                        </imageView>
                     </view>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="iYj-Kq-Ea1" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
             <point key="canvasLocation" x="53" y="375"/>
+            <freeformSimulatedMetrics key="simulatedDestinationMetrics"/>
+            <constraints>
+                <constraint firstItem="launch-image-view" firstAttribute="leading" secondItem="Ze5-6b-2t3" secondAttribute="leading" constant="75" id="launch-image-leading"/>
+                <constraint firstItem="launch-image-view" firstAttribute="top" secondItem="Ze5-6b-2t3" secondAttribute="top" constant="302" id="launch-image-top"/>
+                <constraint firstItem="tap-logo-view" firstAttribute="leading" secondItem="Ze5-6b-2t3" secondAttribute="leading" constant="75" id="tap-logo-leading"/>
+                <constraint firstItem="tap-logo-view" firstAttribute="top" secondItem="Ze5-6b-2t3" secondAttribute="top" constant="302" id="tap-logo-top"/>
+            </constraints>
         </scene>
     </scenes>
+    <resources>
+        <image name="LouncheScreen" width="240" height="240"/>
+        <image name="tapLogo" width="240" height="240"/>
+    </resources>
 </document>
